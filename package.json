@@ -34,4 +34,4 @@
     "undeploy": "cf undeploy sapuidemoorderbrowser --delete-services --delete-service-keys --delete-service-brokers"
   },
   "sapuxLayer": "CUSTOMER_BASE"
-}
+}87
