@@ -1,5 +1,5 @@
 {
-  "name": "orderbrowser",
+  "name": "orderbrowserorder",
   "version": "0.0.1",
   "description": "Master-detail app for browsing orders.",
   "keywords": [
@@ -34,4 +34,4 @@
     "undeploy": "cf undeploy sapuidemoorderbrowser --delete-services --delete-service-keys --delete-service-brokers"
   },
   "sapuxLayer": "CUSTOMER_BASE"
-}87
+}
